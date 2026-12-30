@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "zod": "4.6.7"
   },
   "keywords": [
